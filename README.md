@@ -39,7 +39,8 @@ This project is a command-line based **Help Desk Ticket System** built in Python
    ```
 2. Run the program:  
    ```bash
-   python3 helpdesk_ticket_system.py
+   python3 tickethelpdesk.py
+
    ```
 
 ---
